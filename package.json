@@ -6,7 +6,7 @@
     "cli": "nbb -cp src -m cli"
   },
   "dependencies": {
-    "nbb": "^1.2.191",
+    "nbb": "^1.5.212",
     "npm-check-updates": "^17.0.6",
     "readline-sync": "^1.4.10"
   },
