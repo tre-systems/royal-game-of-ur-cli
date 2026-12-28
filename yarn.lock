@@ -126,10 +126,10 @@ ms@^2.1.3:
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
 
-nbb@^1.2.191:
-  version "1.5.211"
-  resolved "https://registry.yarnpkg.com/nbb/-/nbb-1.5.211.tgz#cd67319975a932ed80d889efb1d13086af286e11"
-  integrity sha512-VgOlYvseeVYuDCAk5ehzAFZlNBu12gygZcIF2gRBFbNvCH5mMJlghvj8ag5gDZVNZ3AnorxWGAENMmcdVhIISQ==
+nbb@^1.6.215:
+  version "1.6.215"
+  resolved "https://registry.yarnpkg.com/nbb/-/nbb-1.6.215.tgz#55dc2695c627813b2f8af4988d1a2e8b947d0298"
+  integrity sha512-SF1tfTvyigi65Q/MjvqmK9RcyxHHgG3bhdE5i+Dmsv8fVBOycTAS8sqAu6q98rOzQwXh2845y+QeRJB6dX4xCw==
   dependencies:
     import-meta-resolve "^4.1.0"
 
