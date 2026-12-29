@@ -10,6 +10,6 @@
     "readline-sync": "^1.4.10"
   },
   "devDependencies": {
-    "nodemon": "^3.1.4"
+    "nodemon": "^3.1.15"
   }
 }
